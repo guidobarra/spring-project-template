@@ -1,15 +1,17 @@
 package com.guba.spring.templatespring;
 
-import lombok.extern.log4j.Log4j2;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-@Log4j2
 public class TemplateApp {
 
+    private static final Logger LOGGER = LoggerFactory.getLogger(TemplateApp.class);
+
     public static void main(String[] args) {
-        log.debug("Startup app java spring template");
+        LOGGER.debug("Startup app java spring template");
         SpringApplication.run(TemplateApp.class, args);
     }
 }
